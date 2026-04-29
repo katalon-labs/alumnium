@@ -1,0 +1,90 @@
+<RootWebArea raw_id="1" backendDOMNodeId="7" nodeId="7" ignored="false" name="TodoMVC: React" focusable="true">
+  <none raw_id="2" backendDOMNodeId="6" nodeId="6" ignored="true">
+    <none raw_id="3" backendDOMNodeId="5" nodeId="5" ignored="true">
+      <generic raw_id="4" backendDOMNodeId="4" nodeId="4" ignored="false" name="">
+        <generic raw_id="5" backendDOMNodeId="30" nodeId="30" ignored="false" name="">
+          <heading raw_id="6" backendDOMNodeId="21" nodeId="21" ignored="false" name="todos" level="1">
+            <StaticText raw_id="7" backendDOMNodeId="20" nodeId="20" ignored="false" name="todos" />
+          </heading>
+          <generic raw_id="8" backendDOMNodeId="29" nodeId="29" ignored="false" name="">
+            <textbox raw_id="9" backendDOMNodeId="26" nodeId="26" ignored="false" name="New Todo Input" invalid="false" focusable="true" editable="plaintext" settable="true" multiline="false" readonly="false" required="false" labelledby="">
+              <none raw_id="10" backendDOMNodeId="23" nodeId="23" ignored="true" />
+              <generic raw_id="11" backendDOMNodeId="24" nodeId="24" ignored="false" name="" editable="plaintext" />
+            </textbox>
+            <LabelText raw_id="12" backendDOMNodeId="28" nodeId="28" ignored="false" name="">
+              <StaticText raw_id="13" backendDOMNodeId="27" nodeId="27" ignored="false" name="New Todo Input" />
+            </LabelText>
+          </generic>
+        </generic>
+        <main raw_id="14" backendDOMNodeId="19" nodeId="19" ignored="false" name="">
+          <generic raw_id="15" backendDOMNodeId="59" nodeId="59" ignored="false" name="">
+            <checkbox raw_id="16" backendDOMNodeId="55" nodeId="55" ignored="false" name="" invalid="false" focusable="true" checked="false" />
+            <LabelText raw_id="17" backendDOMNodeId="58" nodeId="58" ignored="false" name="">
+              <generic raw_id="18" backendDOMNodeId="56" nodeId="56" ignored="false" name="">
+                <StaticText raw_id="19" nodeId="-1000000002" ignored="false" name="\u276f" />
+              </generic>
+              <StaticText raw_id="20" backendDOMNodeId="57" nodeId="57" ignored="false" name="Toggle All Input" />
+            </LabelText>
+          </generic>
+          <list raw_id="21" backendDOMNodeId="18" nodeId="18" ignored="false" name="">
+            <listitem raw_id="22" backendDOMNodeId="54" nodeId="54" ignored="false" name="" level="1">
+              <none raw_id="23" backendDOMNodeId="53" nodeId="53" ignored="true">
+                <checkbox raw_id="24" backendDOMNodeId="49" nodeId="49" ignored="false" name="" invalid="false" focusable="true" focused="true" checked="true" />
+                <LabelText raw_id="25" backendDOMNodeId="51" nodeId="51" ignored="false" name="">
+                  <StaticText raw_id="26" backendDOMNodeId="50" nodeId="50" ignored="false" name="hello" />
+                </LabelText>
+              </none>
+            </listitem>
+            <listitem raw_id="27" backendDOMNodeId="68" nodeId="68" ignored="false" name="" level="1">
+              <none raw_id="28" backendDOMNodeId="67" nodeId="67" ignored="true">
+                <checkbox raw_id="29" backendDOMNodeId="63" nodeId="63" ignored="false" name="" invalid="false" focusable="true" checked="false" />
+                <LabelText raw_id="30" backendDOMNodeId="65" nodeId="65" ignored="false" name="">
+                  <StaticText raw_id="31" backendDOMNodeId="64" nodeId="64" ignored="false" name="he" />
+                </LabelText>
+              </none>
+            </listitem>
+          </list>
+        </main>
+        <generic raw_id="32" backendDOMNodeId="48" nodeId="48" ignored="false" name="">
+          <none raw_id="33" backendDOMNodeId="35" nodeId="35" ignored="true">
+            <StaticText raw_id="34" backendDOMNodeId="34" nodeId="34" ignored="false" name="1 item left!" />
+          </none>
+          <list raw_id="35" backendDOMNodeId="45" nodeId="45" ignored="false" name="">
+            <listitem raw_id="36" backendDOMNodeId="38" nodeId="38" ignored="false" name="" level="1">
+              <link raw_id="37" backendDOMNodeId="37" nodeId="37" ignored="false" name="All" focusable="true">
+                <StaticText raw_id="38" backendDOMNodeId="36" nodeId="36" ignored="false" name="All" />
+              </link>
+            </listitem>
+            <listitem raw_id="39" backendDOMNodeId="41" nodeId="41" ignored="false" name="" level="1">
+              <link raw_id="40" backendDOMNodeId="40" nodeId="40" ignored="false" name="Active" focusable="true">
+                <StaticText raw_id="41" backendDOMNodeId="39" nodeId="39" ignored="false" name="Active" />
+              </link>
+            </listitem>
+            <listitem raw_id="42" backendDOMNodeId="44" nodeId="44" ignored="false" name="" level="1">
+              <link raw_id="43" backendDOMNodeId="43" nodeId="43" ignored="false" name="Completed" focusable="true">
+                <StaticText raw_id="44" backendDOMNodeId="42" nodeId="42" ignored="false" name="Completed" />
+              </link>
+            </listitem>
+          </list>
+          <button raw_id="45" backendDOMNodeId="47" nodeId="47" ignored="false" name="Clear completed" invalid="false" focusable="true">
+            <StaticText raw_id="46" backendDOMNodeId="46" nodeId="46" ignored="false" name="Clear completed" />
+          </button>
+        </generic>
+      </generic>
+      <contentinfo raw_id="47" backendDOMNodeId="16" nodeId="16" ignored="false" name="">
+        <paragraph raw_id="48" backendDOMNodeId="9" nodeId="9" ignored="false" name="">
+          <StaticText raw_id="49" backendDOMNodeId="8" nodeId="8" ignored="false" name="Double-click to edit a todo" />
+        </paragraph>
+        <paragraph raw_id="50" backendDOMNodeId="11" nodeId="11" ignored="false" name="">
+          <StaticText raw_id="51" backendDOMNodeId="10" nodeId="10" ignored="false" name="Created by the TodoMVC Team" />
+        </paragraph>
+        <paragraph raw_id="52" backendDOMNodeId="15" nodeId="15" ignored="false" name="">
+          <StaticText raw_id="53" backendDOMNodeId="12" nodeId="12" ignored="false" name="Part of " />
+          <link raw_id="54" backendDOMNodeId="14" nodeId="14" ignored="false" name="TodoMVC" focusable="true">
+            <StaticText raw_id="55" backendDOMNodeId="13" nodeId="13" ignored="false" name="TodoMVC" />
+          </link>
+        </paragraph>
+      </contentinfo>
+    </none>
+  </none>
+</RootWebArea>

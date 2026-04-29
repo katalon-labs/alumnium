@@ -1,0 +1,35 @@
+[tools]
+java = "21"
+maven = "3.9"
+
+[tasks.install]
+run = "mvn -B -q dependency:resolve"
+
+[tasks.clean]
+run = "mvn -B -q clean"
+
+[tasks.build]
+run = "mvn -B -q -DskipTests package"
+sources = ["src/**/*", "pom.xml"]
+outputs = ["target/*.jar"]
+
+[tasks.format]
+run = "mvn -B -q com.spotify.fmt:fmt-maven-plugin:format"
+
+[tasks."format:check"]
+run = "mvn -B -q com.spotify.fmt:fmt-maven-plugin:check"
+
+[tasks.types]
+description = "javac compile-only check (Java has no separate type-check step)"
+run = "mvn -B -q -DskipTests compile"
+
+[tasks.lint]
+description = "No lint configured yet"
+run = "true"
+
+[tasks."test/unit"]
+run = "mvn -B -q test"
+
+[tasks."test/system:selenium"]
+description = "Run @Tag('system') tests — requires Chrome, ALUMNIUM_SERVER_URL or `alumnium` on PATH, and an LLM key"
+run = "mvn -B test -Dgroups=system -Dtest.excludedGroups="

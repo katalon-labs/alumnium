@@ -69,6 +69,7 @@ run = "ollama pull $(mise //packages/typescript:get-ollama-model)"
 depends = [
   "//packages/typescript:build",
   "//packages/python:build",
+  "//packages/java:build",
   "//websites/docs:build",
 ]
 description = "Build all packages"
@@ -113,7 +114,7 @@ depends = [
 ]
 
 [tasks.types]
-depends = ["types/ts", "//packages/python:types"]
+depends = ["types/ts", "//packages/python:types", "//packages/java:types"]
 
 [tasks.lint]
 description = "Lint all packages"
@@ -130,7 +131,11 @@ run = "bun run tsgo --build"
 run = "bun run tsgo --build --watch"
 
 [tasks."test/unit"]
-depends = ["//packages/typescript:test/unit", "//packages/python:test/unit"]
+depends = [
+  "//packages/typescript:test/unit",
+  "//packages/python:test/unit",
+  "//packages/java:test/unit",
+]
 
 [tasks."test/system"]
 run = [
