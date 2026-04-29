@@ -1,0 +1,23 @@
+README.md
+  2b72c17fb6db1563 36-53,109-129,154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "4788893f061618f3ca443c78e29713cc389616c8",
+  "prompts": {
+    "2b72c17fb6db1563": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a83ecb4-df96-4389-bd19-a4b7ae9cfaf8",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Coty Rosenblath",
+      "messages": [],
+      "total_additions": 40,
+      "total_deletions": 1,
+      "accepted_lines": 2516,
+      "overriden_lines": 0
+    }
+  }
+}
