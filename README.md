@@ -33,6 +33,24 @@ pip install alumnium
 npm install alumnium
 ```
 
+### Java
+
+Not yet published to Maven Central — build from source:
+
+```bash
+mvn -pl packages/java -am install
+```
+
+Then add to your `pom.xml`:
+
+```xml
+<dependency>
+    <groupId>ai.alumnium</groupId>
+    <artifactId>alumnium</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+</dependency>
+```
+
 ### MCP
 
 ```bash
@@ -88,7 +106,27 @@ console.assert((await al.get("atomic number")) === 34);
 await al.quit();
 ```
 
-Check out [documentation][1] and more [Python][2] and [TypeScript][6] examples!
+### Java
+
+```java
+import ai.alumnium.Alumni;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+// export OPENAI_API_KEY=...
+
+ChromeDriver driver = new ChromeDriver();
+driver.get("https://search.brave.com");
+
+Alumni al = Alumni.forSelenium(driver).build();
+al.doAction("type 'selenium' into the search field, then press 'Enter'");
+al.check("page title contains selenium");
+al.check("search results contain selenium.dev");
+assert al.get("atomic number").equals(34);
+
+al.quit();
+```
+
+Check out [documentation][1] and more [Python][2], [TypeScript][6], and [Java][9] examples!
 
 ### MCP
 
@@ -113,3 +151,4 @@ Alumnium is a member of the [TestMu AI][5] Open Source Program, which supports t
 [6]: packages/typescript/examples/
 [7]: https://alumnium.ai/blog/webvoyager-benchmark/
 [8]: https://alumnium.ai/docs/guides/mcp/
+[9]: packages/java/
