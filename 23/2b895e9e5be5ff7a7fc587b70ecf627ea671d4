@@ -1,0 +1,135 @@
+packages/java/src/main/java/ai/alumnium/Alumni.java
+  2b72c17fb6db1563 1-299
+packages/java/src/main/java/ai/alumnium/client/HttpClient.java
+  2b72c17fb6db1563 1-274
+packages/java/src/test/java/ai/alumnium/system/DragAndDropTest.java
+  2b72c17fb6db1563 1-32
+packages/java/src/main/java/ai/alumnium/tools/HoverTool.java
+  2b72c17fb6db1563 1-22
+packages/java/src/main/java/ai/alumnium/tools/SwitchToPreviousTabTool.java
+  2b72c17fb6db1563 1-20
+mise.toml
+  2b72c17fb6db1563 72,117,134-138
+packages/java/src/main/java/ai/alumnium/exceptions/AlumniumException.java
+  2b72c17fb6db1563 1-11
+packages/java/src/main/java/ai/alumnium/tools/ToolSchemaConverter.java
+  2b72c17fb6db1563 1-124
+packages/java/src/main/java/ai/alumnium/tools/NavigateToUrlTool.java
+  2b72c17fb6db1563 1-22
+packages/java/src/main/java/ai/alumnium/tools/UploadTool.java
+  2b72c17fb6db1563 1-60
+packages/java/src/main/java/ai/alumnium/Cache.java
+  2b72c17fb6db1563 1-21
+packages/java/src/test/java/ai/alumnium/system/TabsTest.java
+  2b72c17fb6db1563 1-43
+packages/java/src/main/java/ai/alumnium/tools/PressKeyTool.java
+  2b72c17fb6db1563 1-24
+packages/java/src/test/resources/parity/generate-expected.py
+  2b72c17fb6db1563 1-60
+packages/java/src/main/java/ai/alumnium/drivers/Key.java
+  2b72c17fb6db1563 1-27
+packages/java/src/test/java/ai/alumnium/system/FileUploadTest.java
+  2b72c17fb6db1563 1-76
+packages/java/src/test/java/ai/alumnium/system/CalculatorTest.java
+  2b72c17fb6db1563 1-52
+packages/java/src/main/java/ai/alumnium/tools/NavigateBackTool.java
+  2b72c17fb6db1563 1-21
+packages/java/src/main/java/ai/alumnium/tools/TypeTool.java
+  2b72c17fb6db1563 1-25
+packages/java/src/main/java/ai/alumnium/tools/ClickTool.java
+  2b72c17fb6db1563 1-23
+packages/java/src/main/java/ai/alumnium/drivers/SeleniumDriver.java
+  2b72c17fb6db1563 1-374
+packages/java/src/main/java/ai/alumnium/tools/ExecuteJavascriptTool.java
+  2b72c17fb6db1563 1-22
+packages/java/src/main/resources/ai/alumnium/drivers/scripts/waitFor.js
+  2b72c17fb6db1563 1-8
+packages/java/README.md
+  2b72c17fb6db1563 1-71
+packages/java/src/test/java/ai/alumnium/system/TodoMvcSmokeTest.java
+  2b72c17fb6db1563 1-46
+packages/java/src/main/java/ai/alumnium/client/ServerLifecycle.java
+  2b72c17fb6db1563 1-175
+packages/java/src/test/java/ai/alumnium/accessibility/TreeParityTest.java
+  2b72c17fb6db1563 1-73
+packages/java/src/main/java/ai/alumnium/drivers/BaseDriver.java
+  2b72c17fb6db1563 1-57
+packages/java/src/test/resources/parity/chromium_accessibility_tree.cdp.json
+  2b72c17fb6db1563 1-2193
+packages/java/src/main/java/ai/alumnium/tools/DragAndDropTool.java
+  2b72c17fb6db1563 1-25
+packages/java/src/main/resources/ai/alumnium/drivers/scripts/waiter.js
+  2b72c17fb6db1563 1-334
+packages/java/src/main/java/ai/alumnium/exceptions/CheckFailedException.java
+  2b72c17fb6db1563 1-12
+packages/java/src/main/java/ai/alumnium/tools/PrintToPdfTool.java
+  2b72c17fb6db1563 1-22
+packages/java/src/test/java/ai/alumnium/system/DragSliderTest.java
+  2b72c17fb6db1563 1-32
+packages/java/src/main/java/ai/alumnium/exceptions/DriverNotSupportedException.java
+  2b72c17fb6db1563 1-7
+packages/java/src/main/java/ai/alumnium/Provider.java
+  2b72c17fb6db1563 1-36
+packages/java/src/test/java/ai/alumnium/system/LocatorTest.java
+  2b72c17fb6db1563 1-35
+packages/java/src/main/java/ai/alumnium/tools/DragSliderTool.java
+  2b72c17fb6db1563 1-25
+packages/java/src/test/java/ai/alumnium/system/SystemTestBase.java
+  2b72c17fb6db1563 1-116
+packages/java/.gitignore
+  2b72c17fb6db1563 1-6
+packages/java/src/main/java/ai/alumnium/accessibility/ChromiumAccessibilityTree.java
+  2b72c17fb6db1563 1-492
+packages/java/src/test/resources/parity/chromium_accessibility_tree.expected.xml
+  2b72c17fb6db1563 1-90
+packages/java/src/test/java/ai/alumnium/system/NavigationTest.java
+  2b72c17fb6db1563 1-34
+packages/java/src/main/java/ai/alumnium/Model.java
+  2b72c17fb6db1563 1-69
+packages/java/src/main/java/ai/alumnium/accessibility/BaseAccessibilityTree.java
+  2b72c17fb6db1563 1-9
+packages/java/src/main/java/ai/alumnium/result/DoStep.java
+  2b72c17fb6db1563 1-5
+packages/java/src/main/java/ai/alumnium/Area.java
+  2b72c17fb6db1563 1-146
+packages/java/src/main/java/ai/alumnium/accessibility/AccessibilityElement.java
+  2b72c17fb6db1563 1-69
+packages/java/pom.xml
+  2b72c17fb6db1563 1-119
+packages/java/src/test/java/ai/alumnium/accessibility/ChromiumAccessibilityTreeTest.java
+  2b72c17fb6db1563 1-134
+packages/java/src/main/java/ai/alumnium/tools/BaseTool.java
+  2b72c17fb6db1563 1-72
+packages/java/mise.toml
+  2b72c17fb6db1563 1-35
+packages/java/src/main/java/ai/alumnium/tools/SwitchToNextTabTool.java
+  2b72c17fb6db1563 1-20
+packages/java/src/test/java/ai/alumnium/system/TableTest.java
+  2b72c17fb6db1563 1-75
+packages/java/src/main/java/ai/alumnium/client/Typecasting.java
+  2b72c17fb6db1563 1-75
+packages/java/src/main/java/ai/alumnium/result/DoResult.java
+  2b72c17fb6db1563 1-9
+packages/java/src/main/java/ai/alumnium/tools/ScrollTool.java
+  2b72c17fb6db1563 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "232b895e9e5be5ff7a7fc587b70ecf627ea671d4",
+  "prompts": {
+    "2b72c17fb6db1563": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a83ecb4-df96-4389-bd19-a4b7ae9cfaf8",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Coty Rosenblath",
+      "messages": [],
+      "total_additions": 17505,
+      "total_deletions": 1248,
+      "accepted_lines": 8998,
+      "overriden_lines": 7
+    }
+  }
+}
